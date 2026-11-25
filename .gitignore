@@ -6,3 +6,8 @@ results/
 experiments/nci/
 .env
 experiments/nci/help.txt
+results/
+.env
+*.log
+*.zip
+__pycache__/

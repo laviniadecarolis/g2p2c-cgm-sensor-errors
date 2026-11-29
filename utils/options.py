@@ -113,6 +113,14 @@ class Options:
         self.parser.add_argument('--n_plan_epochs', type=int, default=1, help='')
         self.parser.add_argument('--plan_batch_size', type=int, default=1, help='')
         self.parser.add_argument('--planning_lr', type=float, default=1e-4, help='')
+        
+        # CGM sensor errors (own contribution)
+        self.parser.add_argument('--cgm_lag_tau', type=float, default=0.0, help='extra sensor lag, minutes')
+        self.parser.add_argument('--cgm_gain', type=float, default=1.0, help='calibration gain a0')
+        self.parser.add_argument('--cgm_gain_drift', type=float, default=0.0, help='gain drift a1, per day')
+        self.parser.add_argument('--cgm_offset', type=float, default=0.0, help='calibration offset b0, mg/dL')
+        self.parser.add_argument('--cgm_dropout_prob', type=float, default=0.0, help='chance a gap starts per sample')
+        self.parser.add_argument('--cgm_dropout_len', type=float, default=0.0, help='gap length, minutes')
 
         # deprecated todo: refactor
         self.parser.add_argument('--bgp_pred_mode', type=bool, default=False, help='future bg prediction')

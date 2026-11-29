@@ -3,6 +3,7 @@ from simglucose.patient.t1dpatient import T1DPatient
 from simglucose.sensor.cgm import CGMSensor
 from simglucose.actuator.pump import InsulinPump
 from simglucose.controller.base import Action
+from utils.cgm_errors import RealisticCGMSensor, sensor_error_kwargs, uses_sensor_errors
 
 from utils.extended_scenario import RandomScenario
 
@@ -121,7 +122,12 @@ class T1DSimEnv(gym.Env):
 
         start_time = datetime(2018, 1, 1, hour, 0, 0)
         patient = T1DPatient.withName(self.patient_name, random_init_bg=True, seed=seed4)
-        sensor = CGMSensor.withName(self.SENSOR_HARDWARE, seed=seed2)
+
+        if uses_sensor_errors(self.args):
+            sensor = RealisticCGMSensor.withName(self.SENSOR_HARDWARE, seed=seed2, **sensor_error_kwargs(self.args))
+        else:
+            sensor = CGMSensor.withName(self.SENSOR_HARDWARE, seed=seed2)
+            
         self.sampling_time = sensor.sample_time
         scenario = RandomScenario(start_time=start_time, seed=seed3, opt=self.args)
         pump = InsulinPump.withName(self.INSULIN_PUMP_HARDWARE)

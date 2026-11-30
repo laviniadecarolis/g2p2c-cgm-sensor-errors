@@ -134,7 +134,40 @@ def get_worker_class(agent):
         from agents.g2p2c.worker import Worker
     else:
         from agents.ppo.worker import Worker
-    return Worker
+
+    class EvalWorker(Worker):
+        """Same as the authors' Worker, with two changes to the start-of-day check only:
+        1. the 110-130 mg/dL check uses the error-free reading (clean_CGM_avg), so every sensor
+           condition accepts exactly the same patient starts (paired design);
+        2. rejected starts are retried in a loop instead of recursively (no RecursionError).
+        Everything else (warm-up hour, meal check, test day) is the original code."""
+
+        def init_env(self):
+            if not self.reinit_flag:
+                self.episode += 1
+            while True:
+                self.counter = 0
+                self.init_state = self.env.reset()
+                self.cur_state, self.feat = self.state_space.update(cgm=self.init_state.CGM, ins=0, meal=0)
+                self.pump.calibrate(self.init_state)
+                if self.warm_up_ok():
+                    return
+
+        def warm_up_ok(self):
+            """Original calibration_process, returning True if the start is accepted."""
+            meal_in_warm_up, cur_cgm = False, 0
+            sensor = self.env.unwrapped.env.sensor
+            for t in range(0, self.calibration):  # open-loop warm-up (1 h)
+                state, reward, is_done, info = self.env.step(self.std_basal)
+                cur_cgm = getattr(sensor, 'clean_CGM_avg', state.CGM)  # error-free reading for the check
+                self.cur_state, self.feat = self.state_space.update(cgm=state.CGM, ins=self.std_basal,
+                                                                    meal=info['remaining_time'], hour=self.counter,
+                                                                    meal_type=info['meal_type'])
+                meal_in_warm_up = info['meal_type'] != 0
+            self.reinit_flag = meal_in_warm_up or cur_cgm < 110 or cur_cgm > 130
+            return not self.reinit_flag
+
+    return EvalWorker
 
 
 def validation_args(run_args, condition, out_dir):

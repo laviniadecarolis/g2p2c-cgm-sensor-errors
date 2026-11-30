@@ -46,16 +46,32 @@ class RealisticCGMSensor(CGMSensor):
         self._gap_left = 0.0
         self._dropout_rng = np.random.RandomState(
             None if self._seed is None else (self._seed + 12345) % 2**31)
+        self.clean_CGM = 0.0                          # latest error-free reading
+        self._clean_window = []                       # error-free value at each of the last 5 minutes
+        self.clean_CGM_avg = 0.0                      # their 5-min average, as the simulator reports CGM
 
     def reset(self):
         super().reset()
         self._reset_error_state()
 
+    def _record_clean(self):
+        """Keep the error-free value for each simulated minute and average the last 5 exactly as
+        simglucose's env.step() averages the sensor output, so clean_CGM_avg equals the
+        observation an error-free sensor would have produced."""
+        self._clean_window.append(self.clean_CGM)
+        self._clean_window = self._clean_window[-int(self.sample_time):]
+        avg = 0.0
+        for v in self._clean_window:
+            avg += v / self.sample_time
+        self.clean_CGM_avg = avg
+
     def measure(self, patient):
         if patient.t % self.sample_time != 0:
+            self._record_clean()
             return self._last_CGM                     # zero-order hold between samples
 
-        G = patient.observation.Gsub
+        G_true = patient.observation.Gsub             # true subcutaneous glucose, before any error
+        G = G_true
 
         # 1. Lag: exact discretisation of a first-order filter, dG/dt = (G - G_lag) / tau
         if self.lag_tau > 0:
@@ -70,7 +86,12 @@ class RealisticCGMSensor(CGMSensor):
         G = (self.gain + self.gain_drift_per_day * days) * G + self.offset
 
         # Default simulator noise and sensor range, as in CGMSensor
-        CGM = G + next(self._noise_generator)
+        noise = next(self._noise_generator)           # drawn once, shared by both readings below
+        # Reading an error-free sensor would give (identical to the original CGMSensor).
+        # Used only by the evaluation's start-of-day check, never seen by the agent.
+        self.clean_CGM = min(max(G_true + noise, self._params["min"]), self._params["max"])
+        self._record_clean()
+        CGM = G + noise
         CGM = min(max(CGM, self._params["min"]), self._params["max"])
 
         # 3. Dropouts: hold the last valid reading during a gap

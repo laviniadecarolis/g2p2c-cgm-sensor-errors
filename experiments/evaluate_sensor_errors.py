@@ -48,7 +48,7 @@ sys.path.insert(1, MAIN_PATH)
 warnings.simplefilter('ignore', Warning)
 
 from gym.envs.registration import registry  # noqa: E402
-from utils.core import get_patient_env  # noqa: E402
+from utils.core import get_patient_env, time_in_range  # noqa: E402
 
 # --------------------------------------------------------------------------------------
 # Sensor conditions. Sources: Vettoretti et al. 2019 (Sensors 19:5320, Table 1) for lag,
@@ -69,8 +69,11 @@ CONDITIONS = {
 }
 
 RESULT_COLUMNS = ['run', 'agent', 'patient_id', 'train_seed', 'checkpoint', 'condition', 'trial',
-                  'sim_seed', 'steps_alive', 'failure', 'ri', 'normo', 'hypo', 'sev_hypo', 'hyper',
-                  'sev_hyper', 'lgbi', 'hgbi']
+                  'sim_seed', 'steps_alive', 'failure', 'failure_type', 'sensor_failure', 'min_bg', 'max_bg',
+                  'ri', 'normo', 'hypo', 'sev_hypo', 'hyper', 'sev_hyper', 'lgbi', 'hgbi']
+# All outcome columns (failure, ri, normo, hypo, ...) are computed on TRUE glucose.
+# sensor_failure = whether the authors' sensor-based rule (CGM <= 40 or >= 600) would have
+# declared a failure during the same day; kept only to measure how much that rule misleads.
 TRACES_KEPT = 5  # keep step-by-step logs of the first N trials per run x condition
 
 
@@ -167,6 +170,52 @@ def get_worker_class(agent):
             self.reinit_flag = meal_in_warm_up or cur_cgm < 110 or cur_cgm > 130
             return not self.reinit_flag
 
+        def rollout(self, policy):
+            """Test day, step by step as in the authors' rollout (testing mode), with one change:
+            the agent still sees the (faulty) CGM, but the day is judged on TRUE glucose:
+            it stops when true glucose <= 40 or >= 600, and all metrics use true glucose."""
+            if hasattr(self, 'CGPredHorizon'):  # G2P2C only; kept so the agent behaves exactly as in the original
+                self.bgp_buffer.clear()
+                self.CGPredHorizon.reset()
+            self.init_env()
+            sim = self.env.unwrapped.env  # simglucose simulator: holds the true glucose (BG)
+            cgm_trace, bg_trace, ins_trace, meal_trace = [], [], [], []
+            sensor_failure = 0
+            for _ in range(self.max_test_epi_len):
+                policy_step = policy.get_action(self.cur_state, self.feat)
+                rl_action, pump_action = self.pump.action(agent_action=policy_step['action'][0],
+                                                          prev_state=self.init_state, prev_info=None)
+                state, _reward, _done, info = self.env.step(pump_action)
+                if hasattr(self, 'CGPredHorizon'):
+                    self.CGPredHorizon.update(self.cur_state, self.feat, policy_step['action'][0], state.CGM, policy)
+                self.cur_state, self.feat = self.state_space.update(cgm=state.CGM, ins=pump_action,
+                                                                    meal=info['remaining_time'], hour=(self.counter + 1),
+                                                                    meal_type=info['meal_type'], carbs=info['future_carb'])
+                true_bg = sim.BG_hist[-1]  # true glucose over the last 5 min (what the sensor tries to measure)
+                cgm_trace.append(state.CGM)
+                bg_trace.append(true_bg)
+                ins_trace.append(pump_action)
+                meal_trace.append(info['meal'] * info['sample_time'])
+                if state.CGM <= 40 or state.CGM >= 600:
+                    sensor_failure = 1
+                self.counter += 1
+                if true_bg <= 40 or true_bg >= 600:
+                    break
+            failure = int(bg_trace[-1] <= 40 or bg_trace[-1] >= 600)
+            failure_type = ('low' if bg_trace[-1] <= 40 else 'high') if failure else ''
+            normo, hypo, sev_hypo, hyper, lgbi, hgbi, ri, sev_hyper = time_in_range(
+                list(bg_trace), meal_trace, ins_trace, self.episode, self.counter, display=False)
+            with open(os.path.join(self.args.experiment_dir, 'testing', 'data',
+                                   'trace_' + str(self.worker_id) + '.csv'), 'w', newline='') as f:
+                w = csv.writer(f)
+                w.writerow(['t', 'cgm', 'true_bg', 'insulin', 'meal'])
+                for t in range(len(bg_trace)):
+                    w.writerow([t, cgm_trace[t], bg_trace[t], ins_trace[t], meal_trace[t]])
+            return dict(steps_alive=self.counter, failure=failure, failure_type=failure_type,
+                        sensor_failure=sensor_failure, min_bg=min(bg_trace), max_bg=max(bg_trace),
+                        ri=ri, normo=normo, hypo=hypo, sev_hypo=sev_hypo, hyper=hyper,
+                        sev_hyper=sev_hyper, lgbi=lgbi, hgbi=hgbi)
+
     return EvalWorker
 
 
@@ -261,15 +310,11 @@ def main():
                 worker = Worker(args, 'testing', patients, env_ids, sim_seed, unique_id, 'cpu')
                 with torch.no_grad():
                     out = worker.rollout(policy)
-                data = out[0] if isinstance(out, tuple) else out
-                ri, alive, normo, hypo, sev_hypo, hyper, lgbi, hgbi, sev_hyper = data
-                failure = int(alive < args.max_test_epi_len)
-                n_fail += failure
-                ris.append(ri)
+                n_fail += out['failure']
+                ris.append(out['ri'])
                 with open(res_path, 'a', newline='') as f:
                     csv.writer(f).writerow([run, run_args.agent, run_args.patient_id, run_args.seed, episode,
-                                            cond, i, sim_seed, alive, failure, ri, normo, hypo, sev_hypo,
-                                            hyper, sev_hyper, lgbi, hgbi])
+                                            cond, i, sim_seed] + [out[c] for c in RESULT_COLUMNS[8:]])
                 registry.env_specs.pop(worker.env_id, None)
                 if i >= TRACES_KEPT:  # keep disk use small
                     for f in glob.glob(os.path.join(cond_dir, 'testing', 'data', '*_' + str(unique_id) + '.csv')):

@@ -1,0 +1,1991 @@
+
+=== g2p2c_adol1_s1 | g2p2c | patient 0 | seed 1 | checkpoint 195 ===
+  none           trials  200  failures    0 (  0.0%)  mean RI    2.93  [276 s]
+  lag6           trials  200  failures    0 (  0.0%)  mean RI    2.93  [281 s]
+  gain087        trials  200  failures    0 (  0.0%)  mean RI    2.58  [100 s]
+Traceback (most recent call last):
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/experiments/evaluate_sensor_errors.py", line 252, in <module>
+    main()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/experiments/evaluate_sensor_errors.py", line 228, in main
+    worker = Worker(args, 'testing', patients, env_ids, sim_seed, unique_id, 'cpu')
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 35, in __init__
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 50, in init_env
+    self.calibration_process()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 64, in calibration_process
+    self.init_env()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/agents/g2p2c/worker.py", line 47, in init_env
+    self.init_state = self.env.reset()
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/gym/core.py", line 104, in reset
+    return self._reset()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/utils/extended_T1DSimEnv.py", line 103, in _reset
+    self.env, _, _, _ = self._create_env_from_random_state()
+  File "/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/utils/extended_T1DSimEnv.py", line 124, in _create_env_from_random_state
+    patient = T1DPatient.withName(self.patient_name, random_init_bg=True, seed=seed4)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/simglucose/patient/t1dpatient.py", line 61, in withName
+    patient_params = pd.read_csv(PATIENT_PARA_FILE)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/util/_decorators.py", line 311, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/io/parsers/readers.py", line 586, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/io/parsers/readers.py", line 488, in _read
+    return parser.read(nrows)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/io/parsers/readers.py", line 1059, in read
+    df = DataFrame(col_dict, columns=columns, index=index)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/frame.py", line 614, in __init__
+    mgr = dict_to_mgr(data, index, columns, dtype=dtype, copy=copy, typ=manager)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/internals/construction.py", line 416, in dict_to_mgr
+    arrays = Series(data, index=columns, dtype=object)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/series.py", line 405, in __init__
+    data, index = self._init_dict(data, index, dtype)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/series.py", line 502, in _init_dict
+    s = s.reindex(index, copy=False)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/series.py", line 4580, in reindex
+    return super().reindex(index=index, **kwargs)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/generic.py", line 4804, in reindex
+    if all(
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/generic.py", line 4805, in <genexpr>
+    self._get_axis(axis).identical(ax)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 4819, in identical
+    self.equals(other)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 4805, in equals
+    return array_equivalent(self._values, other._values)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/dtypes/missing.py", line 442, in array_equivalent
+    if is_string_dtype(left.dtype) or is_string_dtype(right.dtype):
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/dtypes/common.py", line 571, in is_string_dtype
+    return _is_dtype(arr_or_dtype, condition)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/dtypes/common.py", line 1540, in _is_dtype
+    return condition(dtype)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/dtypes/common.py", line 562, in condition
+    return dtype.kind in ("O", "S", "U") and not is_excluded_dtype(dtype)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/dtypes/common.py", line 569, in is_excluded_dtype
+    return any(is_excluded(dtype) for is_excluded in is_excluded_checks)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/dtypes/common.py", line 569, in <genexpr>
+    return any(is_excluded(dtype) for is_excluded in is_excluded_checks)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/dtypes/common.py", line 455, in is_period_dtype
+    return PeriodDtype.is_dtype(arr_or_dtype)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/dtypes/dtypes.py", line 969, in is_dtype
+    return super().is_dtype(dtype)
+  File "/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/pandas/core/dtypes/base.py", line 289, in is_dtype
+    if isinstance(dtype, (ABCSeries, ABCIndex, ABCDataFrame, np.dtype)):
+RecursionError: maximum recursion depth exceeded

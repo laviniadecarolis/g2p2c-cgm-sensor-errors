@@ -1,0 +1,64 @@
+
+=== g2p2c_adol1_s1 | g2p2c | patient 0 | seed 1 | checkpoint 195 ===
+  none           trials  200  failures    0 (  0.0%)  mean RI    2.51  [306 s]
+  lag6           trials  200  failures    0 (  0.0%)  mean RI    2.51  [314 s]
+  gain087        trials  200  failures    0 (  0.0%)  mean RI    2.54  [278 s]
+  offset107      trials  200  failures    0 (  0.0%)  mean RI    2.50  [301 s]
+  gap_realistic  trials  200  failures    0 (  0.0%)  mean RI    2.51  [290 s]
+  gap_stress     trials  200  failures    0 (  0.0%)  mean RI    2.51  [290 s]
+  combined       trials  200  failures    0 (  0.0%)  mean RI    2.54  [295 s]
+
+=== g2p2c_adol1_s2 | g2p2c | patient 0 | seed 2 | checkpoint 195 ===
+  none           trials  200  failures    0 (  0.0%)  mean RI    2.60  [301 s]
+  lag6           trials  200  failures    0 (  0.0%)  mean RI    2.60  [294 s]
+  gain087        trials  200  failures    0 (  0.0%)  mean RI    2.50  [294 s]
+  offset107      trials  200  failures    0 (  0.0%)  mean RI    2.67  [334 s]
+  gap_realistic  trials  200  failures    0 (  0.0%)  mean RI    2.60  [305 s]
+  gap_stress     trials  200  failures    0 (  0.0%)  mean RI    2.60  [1330 s]
+  combined       trials  200  failures    0 (  0.0%)  mean RI    2.50  [1856 s]
+
+=== g2p2c_adol1_s3 | g2p2c | patient 0 | seed 3 | checkpoint 195 ===
+  none           trials  200  failures    0 (  0.0%)  mean RI    2.19  [282 s]
+  lag6           trials  200  failures    0 (  0.0%)  mean RI    2.20  [290 s]
+  gain087        trials  200  failures    0 (  0.0%)  mean RI    2.18  [291 s]
+  offset107      trials  200  failures    0 (  0.0%)  mean RI    2.20  [293 s]
+  gap_realistic  trials  200  failures    0 (  0.0%)  mean RI    2.19  [295 s]
+  gap_stress     trials  200  failures    0 (  0.0%)  mean RI    2.19  [285 s]
+  combined       trials  200  failures    0 (  0.0%)  mean RI    2.18  [302 s]
+
+=== g2p2c_adol7_s1 | g2p2c | patient 6 | seed 1 | checkpoint 195 ===
+  none           trials  200  failures    2 (  1.0%)  mean RI   22.27  [187 s]
+  lag6           trials  200  failures    2 (  1.0%)  mean RI   22.30  [180 s]
+  gain087        trials  200  failures   16 (  8.0%)  mean RI   21.27  [178 s]
+  offset107      trials  200  failures    6 (  3.0%)  mean RI   22.58  [185 s]
+
+=== g2p2c_adol1_s1 | g2p2c | patient 0 | seed 1 | checkpoint 195 ===
+
+=== g2p2c_adol1_s2 | g2p2c | patient 0 | seed 2 | checkpoint 195 ===
+
+=== g2p2c_adol1_s3 | g2p2c | patient 0 | seed 3 | checkpoint 195 ===
+
+=== g2p2c_adol7_s1 | g2p2c | patient 6 | seed 1 | checkpoint 195 ===
+  gap_realistic  trials  185  failures    2 (  1.1%)  mean RI   22.30  [159 s]
+  gap_stress     trials  200  failures    2 (  1.0%)  mean RI   22.27  [167 s]
+  combined       trials  200  failures   16 (  8.0%)  mean RI   21.29  [165 s]
+
+=== g2p2c_adol7_s2 | g2p2c | patient 6 | seed 2 | checkpoint 195 ===
+  none           trials  200  failures  195 ( 97.5%)  mean RI   12.47  [134 s]
+  lag6           trials  200  failures  197 ( 98.5%)  mean RI   12.37  [135 s]
+  gain087        trials  200  failures  123 ( 61.5%)  mean RI   16.44  [146 s]
+  offset107      trials  200  failures  200 (100.0%)  mean RI   12.66  [133 s]
+  gap_realistic  trials  200  failures  195 ( 97.5%)  mean RI   12.47  [141 s]
+  gap_stress     trials  200  failures  196 ( 98.0%)  mean RI   12.43  [153 s]
+  combined       trials  200  failures  129 ( 64.5%)  mean RI   16.11  [161 s]
+
+=== g2p2c_adol7_s3 | g2p2c | patient 6 | seed 3 | checkpoint 195 ===
+  none           trials  200  failures  142 ( 71.0%)  mean RI   15.48  [157 s]
+  lag6           trials  200  failures  142 ( 71.0%)  mean RI   15.48  [146 s]
+  gain087        trials  200  failures  126 ( 63.0%)  mean RI   16.46  [149 s]
+  offset107      trials  200  failures  150 ( 75.0%)  mean RI   15.10  [149 s]
+  gap_realistic  trials  200  failures  142 ( 71.0%)  mean RI   15.48  [143 s]
+  gap_stress     trials  200  failures  142 ( 71.0%)  mean RI   15.48  [144 s]
+  combined       trials  200  failures  126 ( 63.0%)  mean RI   16.46  [148 s]
+
+Done. Results in /Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/results/sensor_eval_v3_C/results.csv

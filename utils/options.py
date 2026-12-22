@@ -108,6 +108,8 @@ class Options:
 
         # planning phase
         self.parser.add_argument('--use_planning', type=str, default='no', help='no, yes')
+        self.parser.add_argument('--ablation_no_planning', type=int, default=0, help='own addition: 1 = train G2P2C without the planning phase (ablation)')
+        self.parser.add_argument('--ablation_no_model_learning', type=int, default=0, help='own addition: 1 = train G2P2C without the model learning phase (ablation)')
         self.parser.add_argument('--planning_n_step', type=int, default=3, help='')
         self.parser.add_argument('--n_planning_simulations', type=int, default=5, help='')
         self.parser.add_argument('--n_plan_epochs', type=int, default=1, help='')

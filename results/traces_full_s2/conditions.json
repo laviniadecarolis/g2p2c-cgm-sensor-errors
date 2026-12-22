@@ -1,0 +1,26 @@
+{
+  "none": {
+    "cgm_lag_tau": 0.0,
+    "cgm_gain": 1.0,
+    "cgm_gain_drift": 0.0,
+    "cgm_offset": 0.0,
+    "cgm_dropout_prob": 0.0,
+    "cgm_dropout_len": 0.0
+  },
+  "offset107": {
+    "cgm_lag_tau": 0.0,
+    "cgm_gain": 1.0,
+    "cgm_gain_drift": 0.0,
+    "cgm_offset": 10.7,
+    "cgm_dropout_prob": 0.0,
+    "cgm_dropout_len": 0.0
+  },
+  "gain087": {
+    "cgm_lag_tau": 0.0,
+    "cgm_gain": 0.87,
+    "cgm_gain_drift": 0.0,
+    "cgm_offset": 0.0,
+    "cgm_dropout_prob": 0.0,
+    "cgm_dropout_len": 0.0
+  }
+}

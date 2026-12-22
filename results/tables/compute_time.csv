@@ -1,0 +1,25 @@
+run,setting,last_rollout,complete,hours
+g2p2c_adol1_plr3e4_s1,G2P2C 3e-4,195,True,9.87
+g2p2c_adol1_plr3e4_s2,G2P2C 3e-4,195,True,10.17
+g2p2c_adol1_plr3e4_s3,G2P2C 3e-4,195,True,9.36
+g2p2c_adol1_s1,G2P2C 1e-4,195,True,18.17
+g2p2c_adol1_s2,G2P2C 1e-4,195,True,11.96
+g2p2c_adol1_s3,G2P2C 1e-4,195,True,18.15
+g2p2c_adol7_nomodel_s1,"G2P2C no planning, no model",195,True,5.75
+g2p2c_adol7_nomodel_s2,"G2P2C no planning, no model",195,True,5.92
+g2p2c_adol7_nomodel_s3,"G2P2C no planning, no model",195,True,5.88
+g2p2c_adol7_noplan_s1,G2P2C no planning,195,True,5.96
+g2p2c_adol7_noplan_s2,G2P2C no planning,195,True,6.0
+g2p2c_adol7_noplan_s3,G2P2C no planning,195,True,5.36
+g2p2c_adol7_plr3e4_s1,G2P2C 3e-4,195,True,10.17
+g2p2c_adol7_plr3e4_s2,G2P2C 3e-4,195,True,9.95
+g2p2c_adol7_plr3e4_s3,G2P2C 3e-4,195,True,9.31
+g2p2c_adol7_s1,G2P2C 1e-4,195,True,9.81
+g2p2c_adol7_s2,G2P2C 1e-4,195,True,10.21
+g2p2c_adol7_s3,G2P2C 1e-4,195,True,8.33
+ppo_adol1_s1,PPO,195,True,14.15
+ppo_adol1_s2,PPO,195,True,7.55
+ppo_adol1_s3,PPO,195,True,5.36
+ppo_adol7_s1,PPO,195,True,7.07
+ppo_adol7_s2,PPO,195,True,6.47
+ppo_adol7_s3,PPO,195,True,4.44

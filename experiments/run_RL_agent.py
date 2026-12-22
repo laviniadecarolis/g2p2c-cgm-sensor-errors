@@ -85,8 +85,8 @@ def set_agent_parameters(args):
     elif args.agent == 'g2p2c':
         from agents.g2p2c.g2p2c import G2P2C
         from agents.g2p2c.parameters import set_args
-        args.aux_mode = 'dual'
-        args.use_planning = 'yes'
+        args.aux_mode = 'off' if args.ablation_no_model_learning == 1 else 'dual'  # own addition: ablation without model learning
+        args.use_planning = 'no' if args.ablation_no_planning == 1 else 'yes'  # own addition: ablation without planning        
         args = set_args(args)
         args = setup_folders(args)
         weights = MAIN_PATH+'/results/ppo_lstm_12_testing/checkpoints/'

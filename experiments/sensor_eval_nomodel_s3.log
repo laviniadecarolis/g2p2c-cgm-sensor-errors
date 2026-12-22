@@ -1,0 +1,11 @@
+
+=== g2p2c_adol7_nomodel_s3 | g2p2c | patient 6 | seed 3 | checkpoint 195 ===
+  none           trials  200  failures   11 (  5.5%)  mean RI   23.05  [169 s]
+  lag6           trials  200  failures   11 (  5.5%)  mean RI   23.05  [179 s]
+  gain087        trials  200  failures   13 (  6.5%)  mean RI   22.96  [175 s]
+  offset107      trials  200  failures   12 (  6.0%)  mean RI   22.98  [172 s]
+  gap_realistic  trials  200  failures   11 (  5.5%)  mean RI   23.05  [167 s]
+  gap_stress     trials  200  failures   11 (  5.5%)  mean RI   23.05  [165 s]
+  combined       trials  200  failures   13 (  6.5%)  mean RI   22.96  [173 s]
+
+Done. Results in /Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/results/sensor_eval_nomodel_s3/results.csv

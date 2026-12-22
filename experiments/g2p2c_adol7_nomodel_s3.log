@@ -1,0 +1,1385 @@
+/Users/lavinia/miniconda3/envs/g2p2c/lib/python3.10/site-packages/gym/envs/registration.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Policy Network Parameters: 4324
+Value Network Parameters: 4291
+
+Experiment Starting...
+
+Options =================>
+{'agent': 'g2p2c', 'restart': '1', 'm': '', 'device': 'cpu', 'verbose': True, 'seed': 3, 'debug': 0, 'kl': 1, 'folder_id': 'g2p2c_adol7_nomodel_s3', 'main_dir': '/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C', 'experiment_dir': '/Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/results/g2p2c_adol7_nomodel_s3', 'patient_id': 6, 'sensor': 'GuardianRT', 'pump': 'Insulet', 'meal_prob': [0.95, -1, 0.95, -1, 0.95, -1], 'meal_amount': [45, 30, 85, 30, 80, 30], 'meal_variance': [5, 3, 5, 3, 10, 3], 'time_variance': [60, 30, 60, 30, 60, 30], 'action_type': 'exponential', 'action_scale': 5, 'insulin_max': 5, 'insulin_min': 0, 'glucose_max': 600, 'glucose_min': 39, 'target_glucose': 140, 'use_bolus': True, 'use_cf': False, 'glucose_cf_target': 150, 'expert_bolus': False, 'expert_cf': False, 'use_meal_announcement': False, 'use_carb_announcement': False, 'carb_estimation_method': 'real', 'use_tod_announcement': False, 't_meal': 20, 'n_features': 2, 'n_handcrafted_features': 1, 'use_handcraft': 0, 'feature_history': 12, 'calibration': 12, 'max_epi_length': 2880, 'n_action': 1, 'n_hidden': 16, 'n_rnn_layers': 1, 'rnn_directions': 1, 'rnn_only': False, 'bidirectional': False, 'n_step': 256, 'gamma': 1, 'lambda_': 1, 'max_test_epi_len': 288, 'eps_clip': 0.1, 'n_vf_epochs': 5, 'n_pi_epochs': 5, 'target_kl': 0.01, 'pi_lr': 0.00030000000000000003, 'vf_lr': 0.00030000000000000003, 'batch_size': 1024, 'n_training_workers': 16, 'n_testing_workers': 20, 'entropy_coef': 0.001, 'grad_clip': 20, 'normalize_reward': True, 'shuffle_rollout': True, 'return_type': 'average', 'aux_mode': 'off', 'aux_lr': 0.00030000000000000003, 'aux_buffer_max': 25000, 'aux_frequency': 1, 'n_aux_epochs': 5, 'aux_batch_size': 1024, 'aux_vf_coef': 0.01, 'aux_pi_coef': 0.01, 'use_planning': 'no', 'ablation_no_planning': 1, 'ablation_no_model_learning': 1, 'planning_n_step': 6, 'n_planning_simulations': 50, 'n_plan_epochs': 1, 'plan_batch_size': 1024, 'planning_lr': 0.0003, 'cgm_lag_tau': 0.0, 'cgm_gain': 1.0, 'cgm_gain_drift': 0.0, 'cgm_offset': 0.0, 'cgm_dropout_prob': 0.0, 'cgm_dropout_len': 0.0, 'bgp_pred_mode': False, 'n_bgp_steps': 0, 'pretrain_period': 5760, 'sample_size': 1000, 'sac_v2': False, 'discrete_actions': False, 'noise_model': 'normal_dist', 'noise_application': 1, 'noise_std': 0.2, 'soft_tau': 0.005, 'mu_penalty': 1, 'action_penalty_limit': 0, 'action_penalty_coef': 0.1, 'replay_buffer_type': 'random', 'replay_buffer_alpha': 0.6, 'replay_buffer_beta': 0.4, 'replay_buffer_temporal_decay': 1, 'target_action_std': 0.2, 'target_action_lim': 0.5}
+
+Device which the program run on: cpu
+The mean rmse for glucose prediction of Actor: 256.4856243133545
+The mean horizon rmse => 256.9001677847183
+Running pi update...
+The policy loss is: tensor([-0.0278])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 0: Time for rollout: 45.36703276634216, update: 0.633721113204956, testing: 21.981979846954346
+The mean rmse for glucose prediction of Actor: 257.4591770172119
+The mean horizon rmse => 262.84075742724616
+Running pi update...
+The policy loss is: tensor([-0.0263])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 1: Time for rollout: 44.18409609794617, update: 0.4729130268096924, testing: 29.70922875404358
+The mean rmse for glucose prediction of Actor: 261.6708154678345
+The mean horizon rmse => 257.6818383309125
+Running pi update...
+The policy loss is: tensor([-0.0300])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 2: Time for rollout: 43.63392400741577, update: 0.4405529499053955, testing: 18.653242111206055
+The mean rmse for glucose prediction of Actor: 257.5127773284912
+The mean horizon rmse => 263.34809435345335
+Running pi update...
+The policy loss is: tensor([-0.0234])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 3: Time for rollout: 42.02868413925171, update: 0.42674779891967773, testing: 27.805719137191772
+The mean rmse for glucose prediction of Actor: 255.58653259277344
+The mean horizon rmse => 256.0452922526168
+Running pi update...
+The policy loss is: tensor([-0.0163])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 4: Time for rollout: 43.0535671710968, update: 0.5142099857330322, testing: 16.41922092437744
+The mean rmse for glucose prediction of Actor: 259.0725679397583
+The mean horizon rmse => 256.1805478893115
+Running pi update...
+The policy loss is: tensor([-0.0323])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 5: Time for rollout: 41.04970693588257, update: 0.46427392959594727, testing: 25.543554067611694
+The mean rmse for glucose prediction of Actor: 265.98689556121826
+The mean horizon rmse => 257.7682979727066
+Running pi update...
+The policy loss is: tensor([-0.0373])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 6: Time for rollout: 42.10689401626587, update: 0.43989109992980957, testing: 21.042726039886475
+The mean rmse for glucose prediction of Actor: 262.85043716430664
+The mean horizon rmse => 262.61921796636005
+Running pi update...
+The policy loss is: tensor([-0.0364])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 7: Time for rollout: 41.11403489112854, update: 0.42603516578674316, testing: 32.25079798698425
+The mean rmse for glucose prediction of Actor: 260.8464460372925
+The mean horizon rmse => 255.48488922443929
+Running pi update...
+The policy loss is: tensor([-0.0288])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 8: Time for rollout: 38.556004762649536, update: 0.44353604316711426, testing: 22.93906259536743
+The mean rmse for glucose prediction of Actor: 257.29685974121094
+The mean horizon rmse => 258.53556785486415
+Running pi update...
+The policy loss is: tensor([-0.0281])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 9: Time for rollout: 39.019140005111694, update: 0.46907496452331543, testing: 21.96668291091919
+The mean rmse for glucose prediction of Actor: 257.55717945098877
+The mean horizon rmse => 262.9652025978817
+Running pi update...
+The policy loss is: tensor([-0.0544])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 10: Time for rollout: 42.92160391807556, update: 0.5618710517883301, testing: 23.090389013290405
+The mean rmse for glucose prediction of Actor: 261.21992111206055
+The mean horizon rmse => 254.57196101296276
+Running pi update...
+The policy loss is: tensor([-0.0477])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 11: Time for rollout: 44.18510890007019, update: 0.4628138542175293, testing: 28.197553157806396
+The mean rmse for glucose prediction of Actor: 259.1082248687744
+The mean horizon rmse => 262.330307069549
+Running pi update...
+The policy loss is: tensor([-0.0229])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 12: Time for rollout: 36.826427698135376, update: 0.4284942150115967, testing: 23.797931909561157
+The mean rmse for glucose prediction of Actor: 255.23312854766846
+The mean horizon rmse => 259.9764757432765
+Running pi update...
+The policy loss is: tensor([-0.0320])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 13: Time for rollout: 36.088836669921875, update: 0.42679405212402344, testing: 25.891622066497803
+The mean rmse for glucose prediction of Actor: 256.73745250701904
+The mean horizon rmse => 258.5873620438638
+Running pi update...
+The policy loss is: tensor([-0.0152])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 14: Time for rollout: 36.62613296508789, update: 0.44391393661499023, testing: 25.106978178024292
+The mean rmse for glucose prediction of Actor: 260.04639530181885
+The mean horizon rmse => 258.7357402414078
+Running pi update...
+The policy loss is: tensor([-0.0251])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 15: Time for rollout: 34.954169034957886, update: 0.42436909675598145, testing: 22.88080096244812
+The mean rmse for glucose prediction of Actor: 256.00347423553467
+The mean horizon rmse => 260.19966509186276
+Running pi update...
+The policy loss is: tensor([-0.0235])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 16: Time for rollout: 34.39733600616455, update: 0.6459360122680664, testing: 30.37782907485962
+The mean rmse for glucose prediction of Actor: 259.98259830474854
+The mean horizon rmse => 259.94936707320073
+Running pi update...
+The policy loss is: tensor([-0.0469])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 17: Time for rollout: 35.91746807098389, update: 0.6337790489196777, testing: 26.112564086914062
+The mean rmse for glucose prediction of Actor: 261.2937068939209
+The mean horizon rmse => 262.13672882074246
+Running pi update...
+The policy loss is: tensor([-0.0429])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 18: Time for rollout: 34.204034090042114, update: 0.44427490234375, testing: 30.9181489944458
+The mean rmse for glucose prediction of Actor: 255.86685466766357
+The mean horizon rmse => 261.71559283828066
+Running pi update...
+The policy loss is: tensor([-0.0422])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 19: Time for rollout: 33.82829189300537, update: 0.45026612281799316, testing: 27.629681825637817
+The mean rmse for glucose prediction of Actor: 260.58039474487305
+The mean horizon rmse => 256.42486245828536
+Running pi update...
+The policy loss is: tensor([-0.0423])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 20: Time for rollout: 33.58598566055298, update: 0.6682422161102295, testing: 35.10641312599182
+The mean rmse for glucose prediction of Actor: 256.3103857040405
+The mean horizon rmse => 258.10101993907733
+Running pi update...
+The policy loss is: tensor([-0.0360])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 21: Time for rollout: 33.95196986198425, update: 0.4389019012451172, testing: 32.09394097328186
+The mean rmse for glucose prediction of Actor: 257.1447591781616
+The mean horizon rmse => 257.88928119381933
+Running pi update...
+The policy loss is: tensor([-0.0509])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 22: Time for rollout: 33.735032081604004, update: 0.5438394546508789, testing: 28.771485090255737
+The mean rmse for glucose prediction of Actor: 263.47698879241943
+The mean horizon rmse => 263.1616463118917
+Running pi update...
+The policy loss is: tensor([-0.0256])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 23: Time for rollout: 32.20164513587952, update: 0.4398529529571533, testing: 29.489163160324097
+The mean rmse for glucose prediction of Actor: 259.97959995269775
+The mean horizon rmse => 262.21457320370143
+Running pi update...
+The policy loss is: tensor([-0.0248])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 24: Time for rollout: 32.49763488769531, update: 1.0057141780853271, testing: 35.18035578727722
+The mean rmse for glucose prediction of Actor: 260.8491277694702
+The mean horizon rmse => 261.6851585478897
+Running pi update...
+The policy loss is: tensor([-0.0200])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 25: Time for rollout: 34.00256896018982, update: 0.718843936920166, testing: 34.10824108123779
+The mean rmse for glucose prediction of Actor: 261.64334297180176
+The mean horizon rmse => 258.7883971477045
+Running pi update...
+The policy loss is: tensor([-0.0243])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 26: Time for rollout: 33.0349440574646, update: 0.48983097076416016, testing: 31.38892388343811
+The mean rmse for glucose prediction of Actor: 256.95893383026123
+The mean horizon rmse => 254.27687115999768
+Running pi update...
+The policy loss is: tensor([-0.0533])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 27: Time for rollout: 30.765464067459106, update: 0.4416830539703369, testing: 38.46422505378723
+The mean rmse for glucose prediction of Actor: 256.83583068847656
+The mean horizon rmse => 254.16248236418167
+Running pi update...
+The policy loss is: tensor([-0.0265])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 28: Time for rollout: 30.647575855255127, update: 0.8274199962615967, testing: 44.18484616279602
+The mean rmse for glucose prediction of Actor: 253.31009483337402
+The mean horizon rmse => 255.09515224960904
+Running pi update...
+The policy loss is: tensor([-0.0337])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 29: Time for rollout: 32.12046217918396, update: 0.4779369831085205, testing: 46.595110177993774
+The mean rmse for glucose prediction of Actor: 251.65037441253662
+The mean horizon rmse => 253.19326843949676
+Running pi update...
+The policy loss is: tensor([-0.0272])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 30: Time for rollout: 30.25199270248413, update: 0.46018314361572266, testing: 46.17057514190674
+The mean rmse for glucose prediction of Actor: 248.39452743530273
+The mean horizon rmse => 246.08309173177983
+Running pi update...
+The policy loss is: tensor([-0.0195])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 31: Time for rollout: 30.79677677154541, update: 0.4601759910583496, testing: 47.092111110687256
+The mean rmse for glucose prediction of Actor: 245.71788024902344
+The mean horizon rmse => 249.0538030215335
+Running pi update...
+The policy loss is: tensor([-0.0103])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 32: Time for rollout: 29.793172121047974, update: 1.0868887901306152, testing: 66.8771378993988
+The mean rmse for glucose prediction of Actor: 249.66960048675537
+The mean horizon rmse => 249.47489603703596
+Running pi update...
+The policy loss is: tensor([-0.0126])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 33: Time for rollout: 29.922877073287964, update: 0.4713709354400635, testing: 51.55717396736145
+The mean rmse for glucose prediction of Actor: 247.97893238067627
+The mean horizon rmse => 244.36569764496028
+Running pi update...
+The policy loss is: tensor([-0.0194])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 34: Time for rollout: 32.286272048950195, update: 0.443479061126709, testing: 63.52455806732178
+The mean rmse for glucose prediction of Actor: 241.42733001708984
+The mean horizon rmse => 245.87829477283358
+Running pi update...
+The policy loss is: tensor([-0.0172])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 35: Time for rollout: 30.9842529296875, update: 0.4468250274658203, testing: 55.8461811542511
+The mean rmse for glucose prediction of Actor: 239.94932746887207
+The mean horizon rmse => 244.2279329757758
+Running pi update...
+The policy loss is: tensor([-0.0042])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 36: Time for rollout: 30.181952953338623, update: 0.47530388832092285, testing: 59.74834322929382
+The mean rmse for glucose prediction of Actor: 239.67056465148926
+The mean horizon rmse => 236.72706411402072
+Running pi update...
+The policy loss is: tensor([-0.0146])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 37: Time for rollout: 29.909629106521606, update: 0.44330906867980957, testing: 62.15336275100708
+The mean rmse for glucose prediction of Actor: 244.02610969543457
+The mean horizon rmse => 239.40555572985497
+Running pi update...
+The policy loss is: tensor([-0.0198])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 38: Time for rollout: 33.72290086746216, update: 0.45089006423950195, testing: 58.59879779815674
+The mean rmse for glucose prediction of Actor: 243.39372444152832
+The mean horizon rmse => 240.11383048564747
+Running pi update...
+The policy loss is: tensor([-0.0176])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 39: Time for rollout: 29.902567863464355, update: 0.4661891460418701, testing: 59.877131938934326
+The mean rmse for glucose prediction of Actor: 243.11715507507324
+The mean horizon rmse => 240.91629544509058
+Running pi update...
+The policy loss is: tensor([-0.0029])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 40: Time for rollout: 36.192203760147095, update: 0.5389523506164551, testing: 69.4898796081543
+The mean rmse for glucose prediction of Actor: 245.63686656951904
+The mean horizon rmse => 244.20102933411678
+Running pi update...
+The policy loss is: tensor([-0.0134])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 41: Time for rollout: 29.7486469745636, update: 0.5052821636199951, testing: 56.56907391548157
+The mean rmse for glucose prediction of Actor: 246.15694046020508
+The mean horizon rmse => 243.84102805625608
+Running pi update...
+The policy loss is: tensor([-0.0168])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 42: Time for rollout: 30.088660955429077, update: 0.46848273277282715, testing: 63.64000630378723
+The mean rmse for glucose prediction of Actor: 247.42759895324707
+The mean horizon rmse => 247.5755919351394
+Running pi update...
+The policy loss is: tensor([-0.0114])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 43: Time for rollout: 36.99218773841858, update: 0.5651400089263916, testing: 55.33448505401611
+The mean rmse for glucose prediction of Actor: 248.66749668121338
+The mean horizon rmse => 245.97466580901224
+Running pi update...
+The policy loss is: tensor([-0.0067])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 44: Time for rollout: 29.583917140960693, update: 0.45980286598205566, testing: 71.08395791053772
+The mean rmse for glucose prediction of Actor: 251.88532161712646
+The mean horizon rmse => 252.5367861053163
+Running pi update...
+The policy loss is: tensor([-0.0073])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 45: Time for rollout: 32.04684114456177, update: 0.4783480167388916, testing: 66.53741693496704
+The mean rmse for glucose prediction of Actor: 245.2928991317749
+The mean horizon rmse => 243.86022440215655
+Running pi update...
+The policy loss is: tensor([-0.0063])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 46: Time for rollout: 31.989074230194092, update: 0.45604777336120605, testing: 72.20931100845337
+The mean rmse for glucose prediction of Actor: 244.41531944274902
+The mean horizon rmse => 242.35617109726113
+Running pi update...
+The policy loss is: tensor([-0.0069])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 47: Time for rollout: 36.15121626853943, update: 0.4774749279022217, testing: 79.87132501602173
+The mean rmse for glucose prediction of Actor: 239.47180557250977
+The mean horizon rmse => 240.6356292097573
+Running pi update...
+The policy loss is: tensor([-0.0011])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 48: Time for rollout: 34.779375076293945, update: 0.6126081943511963, testing: 87.70821022987366
+The mean rmse for glucose prediction of Actor: 245.954496383667
+The mean horizon rmse => 245.51604203127755
+Running pi update...
+The policy loss is: tensor([-0.0175])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 49: Time for rollout: 67.06700873374939, update: 0.9737541675567627, testing: 69.01032209396362
+The mean rmse for glucose prediction of Actor: 241.70076084136963
+The mean horizon rmse => 246.931171127562
+Running pi update...
+The policy loss is: tensor([-0.0201])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 50: Time for rollout: 35.098284006118774, update: 2.96840500831604, testing: 67.93305587768555
+The mean rmse for glucose prediction of Actor: 249.5577917098999
+The mean horizon rmse => 247.04501366209172
+Running pi update...
+The policy loss is: tensor([-0.0125])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 51: Time for rollout: 31.968903303146362, update: 0.4693267345428467, testing: 60.094478130340576
+The mean rmse for glucose prediction of Actor: 237.25031661987305
+The mean horizon rmse => 245.3579019292352
+Running pi update...
+The policy loss is: tensor([-0.0065])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 52: Time for rollout: 30.820585012435913, update: 0.4604949951171875, testing: 56.746187925338745
+The mean rmse for glucose prediction of Actor: 248.7764654159546
+The mean horizon rmse => 251.3362973552311
+Running pi update...
+The policy loss is: tensor([-0.0068])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 53: Time for rollout: 30.684870958328247, update: 0.5133519172668457, testing: 65.72144722938538
+The mean rmse for glucose prediction of Actor: 242.37355613708496
+The mean horizon rmse => 244.31919978906805
+Running pi update...
+The policy loss is: tensor([-0.0029])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 54: Time for rollout: 30.175565004348755, update: 0.7299962043762207, testing: 69.09421682357788
+The mean rmse for glucose prediction of Actor: 245.86613941192627
+The mean horizon rmse => 245.07299824819734
+Running pi update...
+The policy loss is: tensor([-0.0132])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 55: Time for rollout: 30.552531957626343, update: 0.46698498725891113, testing: 56.128933906555176
+The mean rmse for glucose prediction of Actor: 245.37694931030273
+The mean horizon rmse => 243.5498422678986
+Running pi update...
+The policy loss is: tensor([-0.0101])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 56: Time for rollout: 29.467911958694458, update: 0.5993690490722656, testing: 62.433998823165894
+The mean rmse for glucose prediction of Actor: 245.77806091308594
+The mean horizon rmse => 246.2426875530209
+Running pi update...
+The policy loss is: tensor([-0.0176])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 57: Time for rollout: 29.75477886199951, update: 0.6247720718383789, testing: 55.245275020599365
+The mean rmse for glucose prediction of Actor: 242.898907661438
+The mean horizon rmse => 241.22298820367544
+Running pi update...
+The policy loss is: tensor([-0.0081])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 58: Time for rollout: 30.18443202972412, update: 0.7630438804626465, testing: 65.63996624946594
+The mean rmse for glucose prediction of Actor: 248.33476448059082
+The mean horizon rmse => 248.03337874095098
+Running pi update...
+The policy loss is: tensor([-0.0156])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 59: Time for rollout: 31.190670013427734, update: 0.7392468452453613, testing: 52.90341114997864
+The mean rmse for glucose prediction of Actor: 243.80351543426514
+The mean horizon rmse => 240.36989601966596
+Running pi update...
+The policy loss is: tensor([-0.0114])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 60: Time for rollout: 30.585931062698364, update: 0.7769210338592529, testing: 59.27400183677673
+The mean rmse for glucose prediction of Actor: 246.14509296417236
+The mean horizon rmse => 242.9790905353376
+Running pi update...
+The policy loss is: tensor([-0.0115])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 61: Time for rollout: 30.344223022460938, update: 0.8792629241943359, testing: 61.82846283912659
+The mean rmse for glucose prediction of Actor: 243.6670322418213
+The mean horizon rmse => 244.83188753544025
+Running pi update...
+The policy loss is: tensor([-0.0014])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 62: Time for rollout: 31.10342812538147, update: 0.4688069820404053, testing: 63.68247318267822
+The mean rmse for glucose prediction of Actor: 247.30794620513916
+The mean horizon rmse => 243.5540853194552
+Running pi update...
+The policy loss is: tensor([-0.0115])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 63: Time for rollout: 34.830596923828125, update: 0.4588291645050049, testing: 56.718011140823364
+The mean rmse for glucose prediction of Actor: 244.70990085601807
+The mean horizon rmse => 240.91282919798695
+Running pi update...
+The policy loss is: tensor([-0.0128])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 64: Time for rollout: 30.507484912872314, update: 0.4059319496154785, testing: 61.33169889450073
+The mean rmse for glucose prediction of Actor: 239.96739387512207
+The mean horizon rmse => 243.69874413652144
+Running pi update...
+The policy loss is: tensor([-0.0071])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 65: Time for rollout: 37.013906955718994, update: 0.5490479469299316, testing: 62.27762198448181
+The mean rmse for glucose prediction of Actor: 246.3921194076538
+The mean horizon rmse => 244.27638446481672
+Running pi update...
+The policy loss is: tensor([-0.0077])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 66: Time for rollout: 31.12076711654663, update: 0.4705979824066162, testing: 63.10935878753662
+The mean rmse for glucose prediction of Actor: 243.10341835021973
+The mean horizon rmse => 244.6548971421747
+Running pi update...
+The policy loss is: tensor([-0.0056])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 67: Time for rollout: 32.587050914764404, update: 0.4749467372894287, testing: 61.395928144454956
+The mean rmse for glucose prediction of Actor: 242.24513912200928
+The mean horizon rmse => 240.69945534397172
+Running pi update...
+The policy loss is: tensor([-0.0115])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 68: Time for rollout: 31.76526689529419, update: 0.4718620777130127, testing: 54.25534200668335
+The mean rmse for glucose prediction of Actor: 243.58239650726318
+The mean horizon rmse => 244.78231369981464
+Running pi update...
+The policy loss is: tensor([-0.0059])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 69: Time for rollout: 31.492959022521973, update: 0.47768282890319824, testing: 58.05518102645874
+The mean rmse for glucose prediction of Actor: 243.1357192993164
+The mean horizon rmse => 246.80999147997014
+Running pi update...
+The policy loss is: tensor([-0.0173])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 70: Time for rollout: 30.957526922225952, update: 0.4437227249145508, testing: 62.72248029708862
+The mean rmse for glucose prediction of Actor: 246.98820400238037
+The mean horizon rmse => 239.68332358544103
+Running pi update...
+The policy loss is: tensor([-0.0106])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 71: Time for rollout: 31.519420862197876, update: 0.4767470359802246, testing: 57.15868020057678
+The mean rmse for glucose prediction of Actor: 243.64436435699463
+The mean horizon rmse => 243.0306208474549
+Running pi update...
+The policy loss is: tensor([-0.0150])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 72: Time for rollout: 30.243499040603638, update: 0.563647985458374, testing: 66.17658591270447
+The mean rmse for glucose prediction of Actor: 246.42984008789062
+The mean horizon rmse => 250.44284227609307
+Running pi update...
+The policy loss is: tensor([-0.0054])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 73: Time for rollout: 32.122798204422, update: 0.5217289924621582, testing: 56.659971952438354
+The mean rmse for glucose prediction of Actor: 246.4776029586792
+The mean horizon rmse => 246.49648439301325
+Running pi update...
+The policy loss is: tensor([-0.0090])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 74: Time for rollout: 31.637495756149292, update: 0.447551965713501, testing: 55.36262822151184
+The mean rmse for glucose prediction of Actor: 247.60050868988037
+The mean horizon rmse => 246.69988304242096
+Running pi update...
+The policy loss is: tensor([-0.0126])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 75: Time for rollout: 30.571437120437622, update: 0.40285587310791016, testing: 59.06491994857788
+The mean rmse for glucose prediction of Actor: 242.4719820022583
+The mean horizon rmse => 246.97470615262068
+Running pi update...
+The policy loss is: tensor([-0.0177])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 76: Time for rollout: 31.548024892807007, update: 0.45412111282348633, testing: 57.654149770736694
+The mean rmse for glucose prediction of Actor: 250.44181060791016
+The mean horizon rmse => 248.62513903559412
+Running pi update...
+The policy loss is: tensor([-0.0128])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 77: Time for rollout: 30.892088651657104, update: 0.39284181594848633, testing: 58.28704118728638
+The mean rmse for glucose prediction of Actor: 244.33773612976074
+The mean horizon rmse => 244.2730685355279
+Running pi update...
+The policy loss is: tensor([-0.0271])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 78: Time for rollout: 31.35922408103943, update: 0.47246694564819336, testing: 62.2546911239624
+The mean rmse for glucose prediction of Actor: 235.05112648010254
+The mean horizon rmse => 241.3585695062899
+Running pi update...
+The policy loss is: tensor([-0.0017])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 79: Time for rollout: 29.943926095962524, update: 0.7325968742370605, testing: 68.38959789276123
+The mean rmse for glucose prediction of Actor: 236.48473262786865
+The mean horizon rmse => 244.25121181981442
+Running pi update...
+The policy loss is: tensor([-0.0047])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 80: Time for rollout: 30.847454071044922, update: 0.447965145111084, testing: 65.5256917476654
+The mean rmse for glucose prediction of Actor: 242.31146907806396
+The mean horizon rmse => 239.88242468529194
+Running pi update...
+The policy loss is: tensor([-0.0061])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 81: Time for rollout: 30.110790252685547, update: 0.4002408981323242, testing: 55.734947204589844
+The mean rmse for glucose prediction of Actor: 243.0986680984497
+The mean horizon rmse => 241.00726602050938
+Running pi update...
+The policy loss is: tensor([-0.0202])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 82: Time for rollout: 29.489062070846558, update: 0.426023006439209, testing: 53.566303968429565
+The mean rmse for glucose prediction of Actor: 237.1019687652588
+The mean horizon rmse => 238.5675059821969
+Running pi update...
+The policy loss is: tensor([-0.0089])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 83: Time for rollout: 29.810575246810913, update: 0.6559569835662842, testing: 55.7711238861084
+The mean rmse for glucose prediction of Actor: 234.83548069000244
+The mean horizon rmse => 238.49278361951127
+Running pi update...
+The policy loss is: tensor([-0.0078])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 84: Time for rollout: 29.16983985900879, update: 0.6471011638641357, testing: 56.14666795730591
+The mean rmse for glucose prediction of Actor: 241.60058212280273
+The mean horizon rmse => 242.53973459390252
+Running pi update...
+The policy loss is: tensor([-0.0067])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 85: Time for rollout: 29.935302257537842, update: 0.44757699966430664, testing: 54.47616696357727
+The mean rmse for glucose prediction of Actor: 237.268235206604
+The mean horizon rmse => 234.24371731354185
+Running pi update...
+The policy loss is: tensor([-0.0099])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 86: Time for rollout: 29.73854112625122, update: 0.5284500122070312, testing: 50.906466245651245
+The mean rmse for glucose prediction of Actor: 236.36773490905762
+The mean horizon rmse => 235.17710191186217
+Running pi update...
+The policy loss is: tensor([-0.0110])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 87: Time for rollout: 30.161880254745483, update: 0.4076099395751953, testing: 55.11716294288635
+The mean rmse for glucose prediction of Actor: 236.29925346374512
+The mean horizon rmse => 238.7786497408255
+Running pi update...
+The policy loss is: tensor([-0.0207])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 88: Time for rollout: 29.951740264892578, update: 0.37245798110961914, testing: 54.698421001434326
+The mean rmse for glucose prediction of Actor: 241.4646978378296
+The mean horizon rmse => 241.48415031499232
+Running pi update...
+The policy loss is: tensor([-0.0123])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 89: Time for rollout: 29.67801594734192, update: 0.4605419635772705, testing: 64.25416326522827
+The mean rmse for glucose prediction of Actor: 235.2598991394043
+The mean horizon rmse => 239.66051014639868
+Running pi update...
+The policy loss is: tensor([-0.0113])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 90: Time for rollout: 30.252603769302368, update: 0.4509470462799072, testing: 65.10484385490417
+The mean rmse for glucose prediction of Actor: 240.58430004119873
+The mean horizon rmse => 242.5754441938277
+Running pi update...
+The policy loss is: tensor([-0.0096])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 91: Time for rollout: 31.9648597240448, update: 0.9509150981903076, testing: 63.33665204048157
+The mean rmse for glucose prediction of Actor: 237.61442756652832
+The mean horizon rmse => 241.56061365086518
+Running pi update...
+The policy loss is: tensor([-0.0059])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 92: Time for rollout: 31.187541961669922, update: 0.7549278736114502, testing: 54.294464111328125
+The mean rmse for glucose prediction of Actor: 235.69847869873047
+The mean horizon rmse => 243.79191850025697
+Running pi update...
+The policy loss is: tensor([-0.0056])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 93: Time for rollout: 29.743427991867065, update: 0.38478899002075195, testing: 60.80485987663269
+The mean rmse for glucose prediction of Actor: 237.04829502105713
+The mean horizon rmse => 234.10322713447061
+Running pi update...
+The policy loss is: tensor([-0.0091])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 94: Time for rollout: 29.721343994140625, update: 0.43538713455200195, testing: 59.07655072212219
+The mean rmse for glucose prediction of Actor: 241.21770191192627
+The mean horizon rmse => 238.2952494923377
+Running pi update...
+The policy loss is: tensor([-0.0070])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 95: Time for rollout: 31.931907176971436, update: 0.6903190612792969, testing: 55.692939043045044
+The mean rmse for glucose prediction of Actor: 235.82873249053955
+The mean horizon rmse => 235.58133238070178
+Running pi update...
+The policy loss is: tensor([-0.0237])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 96: Time for rollout: 30.903636932373047, update: 0.6943130493164062, testing: 56.18472695350647
+The mean rmse for glucose prediction of Actor: 235.30827140808105
+The mean horizon rmse => 235.27048617779266
+Running pi update...
+The policy loss is: tensor([-0.0234])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 97: Time for rollout: 30.34757685661316, update: 0.69840407371521, testing: 53.98977994918823
+The mean rmse for glucose prediction of Actor: 234.87846755981445
+The mean horizon rmse => 233.79171912803687
+Running pi update...
+The policy loss is: tensor([-0.0068])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 98: Time for rollout: 31.41974377632141, update: 1.0736169815063477, testing: 62.288076877593994
+The mean rmse for glucose prediction of Actor: 231.27737140655518
+The mean horizon rmse => 236.8797074743419
+Running pi update...
+The policy loss is: tensor([-0.0123])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 99: Time for rollout: 30.394927263259888, update: 0.41698288917541504, testing: 64.27462410926819
+The mean rmse for glucose prediction of Actor: 236.50298404693604
+The mean horizon rmse => 236.85597972389792
+Running pi update...
+The policy loss is: tensor([-0.0120])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 100: Time for rollout: 31.386387825012207, update: 0.796856164932251, testing: 58.79806399345398
+The mean rmse for glucose prediction of Actor: 236.7967882156372
+The mean horizon rmse => 237.37334770424346
+Running pi update...
+The policy loss is: tensor([-0.0199])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 101: Time for rollout: 30.787983894348145, update: 0.6486401557922363, testing: 63.009418964385986
+The mean rmse for glucose prediction of Actor: 241.3957395553589
+The mean horizon rmse => 238.34621277885637
+Running pi update...
+The policy loss is: tensor([-0.0122])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 102: Time for rollout: 31.797467947006226, update: 0.8106410503387451, testing: 61.456987142562866
+The mean rmse for glucose prediction of Actor: 240.80402946472168
+The mean horizon rmse => 243.91348688674694
+Running pi update...
+The policy loss is: tensor([-0.0075])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 103: Time for rollout: 30.64979386329651, update: 0.7318429946899414, testing: 62.9678168296814
+The mean rmse for glucose prediction of Actor: 238.73528385162354
+The mean horizon rmse => 236.0881579893463
+Running pi update...
+The policy loss is: tensor([-0.0079])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 104: Time for rollout: 154.8421597480774, update: 0.7801380157470703, testing: 437.7045929431915
+The mean rmse for glucose prediction of Actor: 236.29101181030273
+The mean horizon rmse => 239.83703228355142
+Running pi update...
+The policy loss is: tensor([-0.0159])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 105: Time for rollout: 1010.5496730804443, update: 0.43258023262023926, testing: 67.43954181671143
+The mean rmse for glucose prediction of Actor: 241.4709930419922
+The mean horizon rmse => 240.23195855525907
+Running pi update...
+The policy loss is: tensor([-0.0030])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 106: Time for rollout: 132.77013301849365, update: 0.4194936752319336, testing: 151.194904088974
+The mean rmse for glucose prediction of Actor: 240.8432559967041
+The mean horizon rmse => 244.34377857198695
+Running pi update...
+The policy loss is: tensor([-0.0094])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 107: Time for rollout: 944.5289771556854, update: 0.37738704681396484, testing: 55.67297291755676
+The mean rmse for glucose prediction of Actor: 243.19793796539307
+The mean horizon rmse => 240.52156590674923
+Running pi update...
+The policy loss is: tensor([-0.0143])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 108: Time for rollout: 33.44773888587952, update: 78.77367305755615, testing: 1063.0971660614014
+The mean rmse for glucose prediction of Actor: 236.33490085601807
+The mean horizon rmse => 239.38701770788404
+Running pi update...
+The policy loss is: tensor([-0.0153])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 109: Time for rollout: 30.11680507659912, update: 0.5323948860168457, testing: 59.75072622299194
+The mean rmse for glucose prediction of Actor: 241.1700267791748
+The mean horizon rmse => 240.40793787825288
+Running pi update...
+The policy loss is: tensor([-0.0052])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 110: Time for rollout: 34.06852674484253, update: 0.5381312370300293, testing: 63.18911266326904
+The mean rmse for glucose prediction of Actor: 239.90444564819336
+The mean horizon rmse => 237.27766445434986
+Running pi update...
+The policy loss is: tensor([-0.0083])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 111: Time for rollout: 34.66368532180786, update: 0.4548940658569336, testing: 161.98084378242493
+The mean rmse for glucose prediction of Actor: 236.59524154663086
+The mean horizon rmse => 236.72341120505874
+Running pi update...
+The policy loss is: tensor([-0.0105])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 112: Time for rollout: 57.62262296676636, update: 0.640326976776123, testing: 83.04836821556091
+The mean rmse for glucose prediction of Actor: 247.16642475128174
+The mean horizon rmse => 247.5683707953245
+Running pi update...
+The policy loss is: tensor([-0.0092])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 113: Time for rollout: 50.08699703216553, update: 0.7811729907989502, testing: 149.96885299682617
+The mean rmse for glucose prediction of Actor: 236.53538608551025
+The mean horizon rmse => 239.6152219965999
+Running pi update...
+The policy loss is: tensor([-0.0055])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 114: Time for rollout: 66.99304699897766, update: 1.2630562782287598, testing: 124.19855189323425
+The mean rmse for glucose prediction of Actor: 238.57789421081543
+The mean horizon rmse => 237.3482723923735
+Running pi update...
+The policy loss is: tensor([-0.0320])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 115: Time for rollout: 71.16549587249756, update: 1.2533700466156006, testing: 133.02017498016357
+The mean rmse for glucose prediction of Actor: 242.5987091064453
+The mean horizon rmse => 239.20607821075802
+Running pi update...
+The policy loss is: tensor([-0.0048])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 116: Time for rollout: 54.32826375961304, update: 0.7259318828582764, testing: 59.93981218338013
+The mean rmse for glucose prediction of Actor: 240.8202896118164
+The mean horizon rmse => 245.28124868735915
+Running pi update...
+The policy loss is: tensor([-0.0088])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 117: Time for rollout: 31.06856608390808, update: 0.44915008544921875, testing: 59.65638089179993
+The mean rmse for glucose prediction of Actor: 237.32089805603027
+The mean horizon rmse => 236.95107178790775
+Running pi update...
+The policy loss is: tensor([-0.0177])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 118: Time for rollout: 30.85697603225708, update: 0.5017459392547607, testing: 55.23640513420105
+The mean rmse for glucose prediction of Actor: 244.05745124816895
+The mean horizon rmse => 241.33926309758334
+Running pi update...
+The policy loss is: tensor([-0.0150])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 119: Time for rollout: 29.84127187728882, update: 0.4398040771484375, testing: 55.246328830718994
+The mean rmse for glucose prediction of Actor: 240.3716058731079
+The mean horizon rmse => 237.68481518772546
+Running pi update...
+The policy loss is: tensor([-0.0061])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 120: Time for rollout: 30.6007080078125, update: 0.4149761199951172, testing: 59.35801696777344
+The mean rmse for glucose prediction of Actor: 239.97731018066406
+The mean horizon rmse => 246.1033414582745
+Running pi update...
+The policy loss is: tensor([-0.0121])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 121: Time for rollout: 29.83963704109192, update: 0.39951586723327637, testing: 59.43981313705444
+The mean rmse for glucose prediction of Actor: 239.3925838470459
+The mean horizon rmse => 240.034092533852
+Running pi update...
+The policy loss is: tensor([-0.0032])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 122: Time for rollout: 30.322930812835693, update: 0.3694422245025635, testing: 60.12900900840759
+The mean rmse for glucose prediction of Actor: 236.8679141998291
+The mean horizon rmse => 244.4671553350156
+Running pi update...
+The policy loss is: tensor([-0.0070])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 123: Time for rollout: 30.32009196281433, update: 0.668895959854126, testing: 59.12173008918762
+The mean rmse for glucose prediction of Actor: 240.44179821014404
+The mean horizon rmse => 237.1157426774943
+Running pi update...
+The policy loss is: tensor([-0.0158])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 124: Time for rollout: 30.542678117752075, update: 0.4569830894470215, testing: 60.692567110061646
+The mean rmse for glucose prediction of Actor: 237.24316787719727
+The mean horizon rmse => 242.15012246288728
+Running pi update...
+The policy loss is: tensor([-0.0040])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 125: Time for rollout: 31.354989051818848, update: 0.445343017578125, testing: 59.87197399139404
+The mean rmse for glucose prediction of Actor: 242.02981281280518
+The mean horizon rmse => 236.7276421974165
+Running pi update...
+The policy loss is: tensor([-0.0106])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 126: Time for rollout: 30.112441778182983, update: 0.4297928810119629, testing: 56.44763803482056
+The mean rmse for glucose prediction of Actor: 238.64018154144287
+The mean horizon rmse => 243.8264753873304
+Running pi update...
+The policy loss is: tensor([-0.0115])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 127: Time for rollout: 30.4353449344635, update: 0.4254570007324219, testing: 58.6035041809082
+The mean rmse for glucose prediction of Actor: 239.19580745697021
+The mean horizon rmse => 240.7999646765572
+Running pi update...
+The policy loss is: tensor([-0.0099])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 128: Time for rollout: 29.959925889968872, update: 0.4324920177459717, testing: 53.418272972106934
+The mean rmse for glucose prediction of Actor: 238.91925811767578
+The mean horizon rmse => 236.99562050038003
+Running pi update...
+The policy loss is: tensor([-0.0033])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 129: Time for rollout: 30.045366048812866, update: 0.5070638656616211, testing: 63.55614185333252
+The mean rmse for glucose prediction of Actor: 244.8402338027954
+The mean horizon rmse => 240.4633630991578
+Running pi update...
+The policy loss is: tensor([-0.0073])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 130: Time for rollout: 30.201424837112427, update: 0.4389491081237793, testing: 58.39714217185974
+The mean rmse for glucose prediction of Actor: 239.1250705718994
+The mean horizon rmse => 238.6602631636073
+Running pi update...
+The policy loss is: tensor([-0.0065])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 131: Time for rollout: 30.497725009918213, update: 1.0070011615753174, testing: 53.60993266105652
+The mean rmse for glucose prediction of Actor: 244.41275596618652
+The mean horizon rmse => 245.13897058580633
+Running pi update...
+The policy loss is: tensor([-0.0143])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 132: Time for rollout: 30.099914073944092, update: 0.4457528591156006, testing: 60.41941809654236
+The mean rmse for glucose prediction of Actor: 240.3917942047119
+The mean horizon rmse => 240.61103595616078
+Running pi update...
+The policy loss is: tensor([-0.0110])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 133: Time for rollout: 30.70380687713623, update: 0.43047499656677246, testing: 51.314703941345215
+The mean rmse for glucose prediction of Actor: 240.06018257141113
+The mean horizon rmse => 243.95056382117167
+Running pi update...
+The policy loss is: tensor([-0.0080])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 134: Time for rollout: 30.292778968811035, update: 0.43808507919311523, testing: 53.623067140579224
+The mean rmse for glucose prediction of Actor: 238.14795398712158
+The mean horizon rmse => 238.74051416752525
+Running pi update...
+The policy loss is: tensor([-0.0382])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 135: Time for rollout: 30.210593938827515, update: 0.6670751571655273, testing: 54.8297438621521
+The mean rmse for glucose prediction of Actor: 242.33284091949463
+The mean horizon rmse => 239.04732911563957
+Running pi update...
+The policy loss is: tensor([-0.0215])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 136: Time for rollout: 30.05492401123047, update: 0.3961479663848877, testing: 48.8830349445343
+The mean rmse for glucose prediction of Actor: 240.4462652206421
+The mean horizon rmse => 238.39959278257302
+Running pi update...
+The policy loss is: tensor([-0.0093])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 137: Time for rollout: 30.775733947753906, update: 0.4358561038970947, testing: 56.43351602554321
+The mean rmse for glucose prediction of Actor: 240.7529993057251
+The mean horizon rmse => 236.05025587265172
+Running pi update...
+The policy loss is: tensor([-0.0083])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 138: Time for rollout: 30.571948051452637, update: 0.4755568504333496, testing: 61.77858304977417
+The mean rmse for glucose prediction of Actor: 238.45039749145508
+The mean horizon rmse => 235.22676337552934
+Running pi update...
+The policy loss is: tensor([-0.0235])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 139: Time for rollout: 30.30643105506897, update: 0.757300853729248, testing: 52.10942602157593
+The mean rmse for glucose prediction of Actor: 240.06730365753174
+The mean horizon rmse => 238.65636728461828
+Running pi update...
+The policy loss is: tensor([-0.0116])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 140: Time for rollout: 30.217981100082397, update: 0.8774030208587646, testing: 54.48190093040466
+The mean rmse for glucose prediction of Actor: 238.6063051223755
+The mean horizon rmse => 239.2190812720228
+Running pi update...
+The policy loss is: tensor([-0.0044])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 141: Time for rollout: 30.158913135528564, update: 0.39314985275268555, testing: 51.26260828971863
+The mean rmse for glucose prediction of Actor: 239.41933631896973
+The mean horizon rmse => 241.44395024138572
+Running pi update...
+The policy loss is: tensor([-0.0067])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 142: Time for rollout: 30.264214038848877, update: 0.3653278350830078, testing: 58.950231075286865
+The mean rmse for glucose prediction of Actor: 238.0422534942627
+The mean horizon rmse => 240.29519747541357
+Running pi update...
+The policy loss is: tensor([-0.0083])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 143: Time for rollout: 29.868469953536987, update: 0.4297490119934082, testing: 68.39383912086487
+The mean rmse for glucose prediction of Actor: 240.4433832168579
+The mean horizon rmse => 243.45129494206083
+Running pi update...
+The policy loss is: tensor([-0.0172])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 144: Time for rollout: 30.223795890808105, update: 0.4360389709472656, testing: 54.27726721763611
+The mean rmse for glucose prediction of Actor: 239.57732391357422
+The mean horizon rmse => 239.7864477450958
+Running pi update...
+The policy loss is: tensor([-0.0170])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 145: Time for rollout: 29.769171953201294, update: 0.6195600032806396, testing: 53.80406999588013
+The mean rmse for glucose prediction of Actor: 238.024263381958
+The mean horizon rmse => 240.25601822472
+Running pi update...
+The policy loss is: tensor([-0.0033])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 146: Time for rollout: 29.93805170059204, update: 0.7802791595458984, testing: 51.981614112854004
+The mean rmse for glucose prediction of Actor: 233.2898941040039
+The mean horizon rmse => 238.35457570340773
+Running pi update...
+The policy loss is: tensor([-0.0007])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 147: Time for rollout: 29.996180295944214, update: 0.4341239929199219, testing: 49.99712824821472
+The mean rmse for glucose prediction of Actor: 236.8453254699707
+The mean horizon rmse => 230.47063626111873
+Running pi update...
+The policy loss is: tensor([-0.0070])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 148: Time for rollout: 29.815314292907715, update: 0.3841218948364258, testing: 66.89777302742004
+The mean rmse for glucose prediction of Actor: 232.4788999557495
+The mean horizon rmse => 237.24589676238753
+Running pi update...
+The policy loss is: tensor([-0.0010])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 149: Time for rollout: 30.181301832199097, update: 0.3941199779510498, testing: 53.27919387817383
+The mean rmse for glucose prediction of Actor: 242.29218864440918
+The mean horizon rmse => 245.93469880526723
+Running pi update...
+The policy loss is: tensor([-0.0001])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 150: Time for rollout: 29.987923860549927, update: 0.38385915756225586, testing: 55.853407859802246
+The mean rmse for glucose prediction of Actor: 238.6454381942749
+The mean horizon rmse => 241.50695544074503
+Running pi update...
+The policy loss is: tensor([-0.0051])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 151: Time for rollout: 30.063157081604004, update: 0.39868617057800293, testing: 65.09169173240662
+The mean rmse for glucose prediction of Actor: 235.4664535522461
+The mean horizon rmse => 237.52974165389438
+Running pi update...
+The policy loss is: tensor([-0.0085])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 152: Time for rollout: 29.870434999465942, update: 0.3681831359863281, testing: 51.70452094078064
+The mean rmse for glucose prediction of Actor: 233.23651504516602
+The mean horizon rmse => 227.9468312237201
+Running pi update...
+The policy loss is: tensor([-0.0020])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 153: Time for rollout: 30.68626880645752, update: 0.4263932704925537, testing: 55.299994707107544
+The mean rmse for glucose prediction of Actor: 238.0413293838501
+The mean horizon rmse => 237.29001634827665
+Running pi update...
+The policy loss is: tensor([-0.0038])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 154: Time for rollout: 29.937777996063232, update: 0.37786293029785156, testing: 54.39209604263306
+The mean rmse for glucose prediction of Actor: 232.10118865966797
+The mean horizon rmse => 229.09380619383367
+Running pi update...
+The policy loss is: tensor([-0.0006])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 155: Time for rollout: 30.092102766036987, update: 0.6501250267028809, testing: 58.301501989364624
+The mean rmse for glucose prediction of Actor: 231.49518489837646
+The mean horizon rmse => 238.38221112574396
+Running pi update...
+The policy loss is: tensor([-0.0011])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 156: Time for rollout: 30.08000898361206, update: 0.5592041015625, testing: 53.61711812019348
+The mean rmse for glucose prediction of Actor: 231.75543975830078
+The mean horizon rmse => 232.41804750382988
+Running pi update...
+The policy loss is: tensor([-0.0005])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 157: Time for rollout: 30.34398913383484, update: 0.362689733505249, testing: 52.482107162475586
+The mean rmse for glucose prediction of Actor: 235.62389087677002
+The mean horizon rmse => 235.60713206225466
+Running pi update...
+The policy loss is: tensor([-0.0018])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 158: Time for rollout: 29.87659001350403, update: 0.4376230239868164, testing: 52.01301193237305
+The mean rmse for glucose prediction of Actor: 232.3808937072754
+The mean horizon rmse => 229.9107008069003
+Running pi update...
+The policy loss is: tensor([-0.0037])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 159: Time for rollout: 30.337345838546753, update: 0.4069831371307373, testing: 53.742472887039185
+The mean rmse for glucose prediction of Actor: 231.54923152923584
+The mean horizon rmse => 237.89560604954448
+Running pi update...
+The policy loss is: tensor([0.0005])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 160: Time for rollout: 30.446115970611572, update: 0.7737689018249512, testing: 47.84467887878418
+The mean rmse for glucose prediction of Actor: 239.62191104888916
+The mean horizon rmse => 236.5566298501425
+Running pi update...
+The policy loss is: tensor([-0.0128])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 161: Time for rollout: 30.216525077819824, update: 0.5172982215881348, testing: 54.36326479911804
+The mean rmse for glucose prediction of Actor: 238.37024879455566
+The mean horizon rmse => 238.89362255142544
+Running pi update...
+The policy loss is: tensor([-0.0028])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 162: Time for rollout: 30.074352025985718, update: 0.6881139278411865, testing: 71.53887295722961
+The mean rmse for glucose prediction of Actor: 240.57720375061035
+The mean horizon rmse => 241.07095615635006
+Running pi update...
+The policy loss is: tensor([-0.0007])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 163: Time for rollout: 29.957868099212646, update: 0.3984251022338867, testing: 55.2648651599884
+The mean rmse for glucose prediction of Actor: 235.8844699859619
+The mean horizon rmse => 236.83370569400734
+Running pi update...
+The policy loss is: tensor([-0.0004])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 164: Time for rollout: 30.045233964920044, update: 0.4014120101928711, testing: 59.15523099899292
+The mean rmse for glucose prediction of Actor: 241.3383445739746
+The mean horizon rmse => 238.98333324331185
+Running pi update...
+The policy loss is: tensor([-0.0014])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 165: Time for rollout: 29.91586208343506, update: 0.5900349617004395, testing: 63.01133894920349
+The mean rmse for glucose prediction of Actor: 238.95534992218018
+The mean horizon rmse => 242.58461674149055
+Running pi update...
+The policy loss is: tensor([-0.0019])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 166: Time for rollout: 30.055664777755737, update: 0.534553050994873, testing: 50.884073972702026
+The mean rmse for glucose prediction of Actor: 235.8272066116333
+The mean horizon rmse => 237.24232831886076
+Running pi update...
+The policy loss is: tensor([-0.0017])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 167: Time for rollout: 30.646875143051147, update: 0.412855863571167, testing: 50.74715995788574
+The mean rmse for glucose prediction of Actor: 245.31691455841064
+The mean horizon rmse => 243.0155734069407
+Running pi update...
+The policy loss is: tensor([-7.2711e-05])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 168: Time for rollout: 30.17924475669861, update: 0.4247879981994629, testing: 56.8232901096344
+The mean rmse for glucose prediction of Actor: 236.24649906158447
+The mean horizon rmse => 236.65064007883228
+Running pi update...
+The policy loss is: tensor([-0.0054])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 169: Time for rollout: 29.933929920196533, update: 0.73785400390625, testing: 57.35462284088135
+The mean rmse for glucose prediction of Actor: 243.79188632965088
+The mean horizon rmse => 245.06402052143767
+Running pi update...
+The policy loss is: tensor([-0.0048])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 170: Time for rollout: 30.185235023498535, update: 0.42392396926879883, testing: 53.88963007926941
+The mean rmse for glucose prediction of Actor: 244.20068073272705
+The mean horizon rmse => 243.43200216774997
+Running pi update...
+The policy loss is: tensor([-0.0006])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 171: Time for rollout: 29.838289976119995, update: 0.6280348300933838, testing: 61.086464166641235
+The mean rmse for glucose prediction of Actor: 238.58806133270264
+The mean horizon rmse => 238.46956715905978
+Running pi update...
+The policy loss is: tensor([-0.0008])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 172: Time for rollout: 29.864177227020264, update: 0.650364875793457, testing: 51.90597724914551
+The mean rmse for glucose prediction of Actor: 234.69501781463623
+The mean horizon rmse => 241.59916819145454
+Running pi update...
+The policy loss is: tensor([-0.0060])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 173: Time for rollout: 30.21448588371277, update: 0.615231990814209, testing: 59.28035616874695
+The mean rmse for glucose prediction of Actor: 238.74508666992188
+The mean horizon rmse => 237.31907267875513
+Running pi update...
+The policy loss is: tensor([-0.0008])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 174: Time for rollout: 30.029993295669556, update: 0.4031710624694824, testing: 54.0674729347229
+The mean rmse for glucose prediction of Actor: 235.89864444732666
+The mean horizon rmse => 235.25885948651077
+Running pi update...
+The policy loss is: tensor([1.4151e-05])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 175: Time for rollout: 30.00696110725403, update: 0.4072446823120117, testing: 64.93414497375488
+The mean rmse for glucose prediction of Actor: 239.09533500671387
+The mean horizon rmse => 233.97783434236914
+Running pi update...
+The policy loss is: tensor([-0.0031])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 176: Time for rollout: 29.839704036712646, update: 0.7079627513885498, testing: 57.28283405303955
+The mean rmse for glucose prediction of Actor: 236.19536972045898
+The mean horizon rmse => 239.89771948870845
+Running pi update...
+The policy loss is: tensor([-0.0031])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 177: Time for rollout: 29.7009117603302, update: 0.6890690326690674, testing: 58.87523412704468
+The mean rmse for glucose prediction of Actor: 242.80385494232178
+The mean horizon rmse => 240.1169506734903
+Running pi update...
+The policy loss is: tensor([-0.0004])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 178: Time for rollout: 30.359591960906982, update: 1.0001389980316162, testing: 61.92049503326416
+The mean rmse for glucose prediction of Actor: 240.35815048217773
+The mean horizon rmse => 237.47048243026717
+Running pi update...
+The policy loss is: tensor([-0.0006])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 179: Time for rollout: 30.251250982284546, update: 0.8503251075744629, testing: 64.33200907707214
+The mean rmse for glucose prediction of Actor: 235.99144744873047
+The mean horizon rmse => 238.2570408910913
+Running pi update...
+The policy loss is: tensor([-0.0002])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 180: Time for rollout: 31.164241075515747, update: 0.5351321697235107, testing: 58.566250801086426
+The mean rmse for glucose prediction of Actor: 237.74620532989502
+The mean horizon rmse => 238.2312202490748
+Running pi update...
+The policy loss is: tensor([-0.0005])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 181: Time for rollout: 29.966773986816406, update: 0.5922260284423828, testing: 54.35541296005249
+The mean rmse for glucose prediction of Actor: 236.51863479614258
+The mean horizon rmse => 241.85714523257394
+Running pi update...
+The policy loss is: tensor([-0.0018])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 182: Time for rollout: 29.644989013671875, update: 0.6465573310852051, testing: 54.60940170288086
+The mean rmse for glucose prediction of Actor: 235.09533977508545
+The mean horizon rmse => 240.48996375274155
+Running pi update...
+The policy loss is: tensor([-0.0060])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 183: Time for rollout: 30.00557589530945, update: 0.9152891635894775, testing: 56.36748695373535
+The mean rmse for glucose prediction of Actor: 241.82725048065186
+The mean horizon rmse => 240.20890166221108
+Running pi update...
+The policy loss is: tensor([0.0009])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 184: Time for rollout: 29.76932406425476, update: 1.918572187423706, testing: 67.12182402610779
+The mean rmse for glucose prediction of Actor: 247.5335283279419
+The mean horizon rmse => 245.6148412223327
+Running pi update...
+The policy loss is: tensor([-0.0022])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 185: Time for rollout: 30.373772144317627, update: 0.44318079948425293, testing: 63.32598114013672
+The mean rmse for glucose prediction of Actor: 235.52118492126465
+The mean horizon rmse => 238.81624685659673
+Running pi update...
+The policy loss is: tensor([-0.0013])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 186: Time for rollout: 29.842201948165894, update: 0.6017980575561523, testing: 56.16463899612427
+The mean rmse for glucose prediction of Actor: 244.50307273864746
+The mean horizon rmse => 244.42548060624787
+Running pi update...
+The policy loss is: tensor([0.0002])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 187: Time for rollout: 30.23237109184265, update: 0.455859899520874, testing: 57.029388189315796
+The mean rmse for glucose prediction of Actor: 244.86787700653076
+The mean horizon rmse => 247.60364528000792
+Running pi update...
+The policy loss is: tensor([-7.1909e-05])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 188: Time for rollout: 29.764065980911255, update: 0.6302337646484375, testing: 55.90834999084473
+The mean rmse for glucose prediction of Actor: 244.93145656585693
+The mean horizon rmse => 243.20084114858523
+Running pi update...
+The policy loss is: tensor([-0.0006])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 189: Time for rollout: 30.430373191833496, update: 0.8289988040924072, testing: 52.453603744506836
+The mean rmse for glucose prediction of Actor: 240.58833408355713
+The mean horizon rmse => 237.99838838613294
+Running pi update...
+The policy loss is: tensor([-0.0051])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 190: Time for rollout: 29.845223903656006, update: 0.7826962471008301, testing: 61.356403827667236
+The mean rmse for glucose prediction of Actor: 243.90564918518066
+The mean horizon rmse => 241.97258966378394
+Running pi update...
+The policy loss is: tensor([-0.0064])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 191: Time for rollout: 30.218504905700684, update: 0.5222630500793457, testing: 56.81595492362976
+The mean rmse for glucose prediction of Actor: 237.4675998687744
+The mean horizon rmse => 241.37280580989363
+Running pi update...
+The policy loss is: tensor([-0.0091])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 192: Time for rollout: 30.646702766418457, update: 0.4328320026397705, testing: 58.891372203826904
+The mean rmse for glucose prediction of Actor: 242.3743133544922
+The mean horizon rmse => 238.34257860733322
+Running pi update...
+The policy loss is: tensor([-0.0014])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 193: Time for rollout: 30.06732201576233, update: 0.41944313049316406, testing: 59.93086385726929
+The mean rmse for glucose prediction of Actor: 243.48161029815674
+The mean horizon rmse => 242.91109728738166
+Running pi update...
+The policy loss is: tensor([-0.0014])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 194: Time for rollout: 29.76170587539673, update: 0.6938810348510742, testing: 54.97676181793213
+The mean rmse for glucose prediction of Actor: 247.58931636810303
+The mean horizon rmse => 248.94488821366886
+Running pi update...
+The policy loss is: tensor([0.0002])
+Running vf update...
+
+Experiment: g2p2c_adol7_nomodel_s3, Rollout 195: Time for rollout: 30.101659774780273, update: 0.4316082000732422, testing: 56.66833305358887
+################## starting the validation trials #######################
+Algo RAN Successfully

@@ -1,14 +1,35 @@
-# Byte-compiled / optimized / DLL files
+# --- Python ---
 __pycache__/
 *.py[cod]
-*.pyc
-results/
-experiments/nci/
+
+# --- Local settings: path of the project on this computer (each user creates their own .env) ---
 .env
-experiments/nci/help.txt
-results/
-.env
-*.log
-*.zip
-__pycache__/
+
+# --- macOS and editor files ---
 .DS_Store
+.idea/
+.vscode/
+
+# --- Archives ---
+*.zip
+
+# --- Original authors' cluster files ---
+experiments/nci/
+
+# --- Results: keep the small raw files, exclude the large ones ---
+# per-step logs written during training (~86 MB per run)
+results/*/training/
+# per-step logs of every test day (~100 MB per run); the per-day summaries
+# (testing_episode_summary_*.csv) are kept
+results/*/testing/data/logs_worker_*
+# debug output of the original code (~5 MB per run)
+results/*/debug.log
+# checkpoints: keep only the final one (episode 195), used by the evaluation
+results/*/checkpoints/*
+!results/*/checkpoints/episode_195_*
+
+# per-day raw files: committed as two archives instead (see scripts/unpack_results.sh)
+results/**/traces/
+results/**/testing/
+!results/archives/
+!results/archives/*.zip

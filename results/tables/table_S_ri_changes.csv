@@ -1,0 +1,37 @@
+algorithm,patient,faulty_sensor,n_days,ri_change,p_ri_holm
+G2P2C 1e-4,Adolescent0,lag6,600,0.0,5.354349569684543e-29
+G2P2C 1e-4,Adolescent0,gain087,600,-0.02,1.4168771324382408e-11
+G2P2C 1e-4,Adolescent0,offset107,600,0.01,1.730014993800197e-17
+G2P2C 1e-4,Adolescent0,gap_realistic,600,0.0,1.0
+G2P2C 1e-4,Adolescent0,gap_stress,600,0.0,0.2355376066370942
+G2P2C 1e-4,Adolescent0,combined,600,-0.02,1.1013523126475145e-10
+G2P2C 1e-4,Adolescent6,lag6,600,0.04,1.4504316756603177e-15
+G2P2C 1e-4,Adolescent6,gain087,600,-0.32,5.006996310023158e-07
+G2P2C 1e-4,Adolescent6,offset107,600,0.52,5.828407943136499e-24
+G2P2C 1e-4,Adolescent6,gap_realistic,600,0.0,0.17361611713663377
+G2P2C 1e-4,Adolescent6,gap_stress,600,0.0,1.0
+G2P2C 1e-4,Adolescent6,combined,600,-0.29,2.1063176822935618e-06
+G2P2C 3e-4,Adolescent0,lag6,600,0.0,6.452944837729613e-11
+G2P2C 3e-4,Adolescent0,gain087,600,-0.01,1.0
+G2P2C 3e-4,Adolescent0,offset107,600,0.01,2.1074983833551252e-06
+G2P2C 3e-4,Adolescent0,gap_realistic,600,0.0,1.0
+G2P2C 3e-4,Adolescent0,gap_stress,600,0.0,1.0
+G2P2C 3e-4,Adolescent0,combined,600,-0.01,1.0
+G2P2C 3e-4,Adolescent6,lag6,600,0.05,1.5683808637418328e-41
+G2P2C 3e-4,Adolescent6,gain087,600,-0.25,2.63925806789394e-14
+G2P2C 3e-4,Adolescent6,offset107,600,-0.01,1.0
+G2P2C 3e-4,Adolescent6,gap_realistic,600,0.0,1.0
+G2P2C 3e-4,Adolescent6,gap_stress,600,0.0,0.2355376066370942
+G2P2C 3e-4,Adolescent6,combined,600,-0.21,1.5816694532774465e-10
+PPO,Adolescent0,lag6,600,0.0,1.0
+PPO,Adolescent0,gain087,600,0.0,0.17361611713663377
+PPO,Adolescent0,offset107,600,0.0,0.12057137413047515
+PPO,Adolescent0,gap_realistic,600,0.0,1.0
+PPO,Adolescent0,gap_stress,600,0.0,0.4104191294138687
+PPO,Adolescent0,combined,600,0.0,0.2355376066370942
+PPO,Adolescent6,lag6,600,0.0,1.810869296867511e-18
+PPO,Adolescent6,gain087,600,0.01,0.4104191294138687
+PPO,Adolescent6,offset107,600,-0.01,0.5651272438567655
+PPO,Adolescent6,gap_realistic,600,0.0,1.0
+PPO,Adolescent6,gap_stress,600,0.0,1.0
+PPO,Adolescent6,combined,600,0.01,0.13845689146776605

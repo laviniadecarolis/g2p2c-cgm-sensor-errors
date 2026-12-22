@@ -1,0 +1,56 @@
+
+=== ppo_adol1_s1 | ppo | patient 0 | seed 1 | checkpoint 195 ===
+  none           trials  200  failures    0 (  0.0%)  mean RI    3.11  [259 s]
+  lag6           trials  200  failures    0 (  0.0%)  mean RI    3.10  [264 s]
+  gain087        trials  200  failures    2 (  1.0%)  mean RI    2.66  [257 s]
+  offset107      trials  200  failures    0 (  0.0%)  mean RI    3.65  [259 s]
+  gap_realistic  trials  200  failures    0 (  0.0%)  mean RI    3.11  [260 s]
+  gap_stress     trials  200  failures    0 (  0.0%)  mean RI    3.09  [260 s]
+  combined       trials  200  failures    2 (  1.0%)  mean RI    2.64  [262 s]
+
+=== ppo_adol1_s2 | ppo | patient 0 | seed 2 | checkpoint 195 ===
+  none           trials  200  failures    0 (  0.0%)  mean RI    2.67  [256 s]
+  lag6           trials  200  failures    0 (  0.0%)  mean RI    2.67  [262 s]
+  gain087        trials  200  failures    0 (  0.0%)  mean RI    2.60  [258 s]
+  offset107      trials  200  failures    0 (  0.0%)  mean RI    2.92  [259 s]
+  gap_realistic  trials  200  failures    0 (  0.0%)  mean RI    2.67  [261 s]
+  gap_stress     trials  200  failures    0 (  0.0%)  mean RI    2.65  [263 s]
+  combined       trials  200  failures    0 (  0.0%)  mean RI    2.58  [259 s]
+
+=== ppo_adol1_s3 | ppo | patient 0 | seed 3 | checkpoint 195 ===
+  none           trials  200  failures    0 (  0.0%)  mean RI    2.70  [255 s]
+  lag6           trials  200  failures    0 (  0.0%)  mean RI    2.69  [263 s]
+  gain087        trials  200  failures    2 (  1.0%)  mean RI    3.02  [266 s]
+  offset107      trials  200  failures    0 (  0.0%)  mean RI    2.84  [265 s]
+  gap_realistic  trials  200  failures    0 (  0.0%)  mean RI    2.70  [269 s]
+  gap_stress     trials  200  failures    0 (  0.0%)  mean RI    2.69  [267 s]
+  combined       trials  200  failures    2 (  1.0%)  mean RI    3.00  [270 s]
+
+=== ppo_adol7_s1 | ppo | patient 6 | seed 1 | checkpoint 195 ===
+  none           trials  200  failures   25 ( 12.5%)  mean RI   22.82  [159 s]
+  lag6           trials  200  failures   23 ( 11.5%)  mean RI   22.79  [163 s]
+  gain087        trials  200  failures    5 (  2.5%)  mean RI   22.82  [162 s]
+  offset107      trials  200  failures   35 ( 17.5%)  mean RI   21.58  [155 s]
+  gap_realistic  trials  200  failures   25 ( 12.5%)  mean RI   22.84  [173 s]
+  gap_stress     trials  200  failures   25 ( 12.5%)  mean RI   22.81  [156 s]
+  combined       trials  200  failures    5 (  2.5%)  mean RI   22.69  [163 s]
+
+=== ppo_adol7_s2 | ppo | patient 6 | seed 2 | checkpoint 195 ===
+  none           trials  200  failures   50 ( 25.0%)  mean RI   22.08  [153 s]
+  lag6           trials  200  failures   47 ( 23.5%)  mean RI   22.22  [156 s]
+  gain087        trials  200  failures    9 (  4.5%)  mean RI   22.84  [162 s]
+  offset107      trials  200  failures   72 ( 36.0%)  mean RI   20.38  [155 s]
+  gap_realistic  trials  200  failures   50 ( 25.0%)  mean RI   22.09  [157 s]
+  gap_stress     trials  200  failures   50 ( 25.0%)  mean RI   22.07  [152 s]
+  combined       trials  200  failures    9 (  4.5%)  mean RI   22.73  [159 s]
+
+=== ppo_adol7_s3 | ppo | patient 6 | seed 3 | checkpoint 195 ===
+  none           trials  200  failures   15 (  7.5%)  mean RI   23.59  [156 s]
+  lag6           trials  200  failures   13 (  6.5%)  mean RI   23.51  [158 s]
+  gain087        trials  200  failures   24 ( 12.0%)  mean RI   21.57  [154 s]
+  offset107      trials  200  failures   13 (  6.5%)  mean RI   22.33  [160 s]
+  gap_realistic  trials  200  failures   15 (  7.5%)  mean RI   23.61  [160 s]
+  gap_stress     trials  200  failures   15 (  7.5%)  mean RI   23.57  [162 s]
+  combined       trials  200  failures   23 ( 11.5%)  mean RI   21.53  [158 s]
+
+Done. Results in /Users/lavinia/Documents/UNIVERSITÀ/Y4/Reinforcement Learning/rl-coursework/G2P2C/results/sensor_eval_v2_B/results.csv

@@ -260,6 +260,8 @@ def main():
     p.add_argument('--checkpoint', type=int, default=-1, help='-1 = last saved checkpoint')
     p.add_argument('--out', type=str, default='sensor_eval')
     p.add_argument('--slow_sim', action='store_true', help='do not apply the simglucose speed-up')
+    p.add_argument('--keep_traces', type=int, default=TRACES_KEPT,
+                   help='keep the step-by-step traces of the first N trials (default 5). Results are not affected.')
     opt = p.parse_args()
     if not opt.slow_sim:
         speed_up_simglucose()
@@ -316,7 +318,7 @@ def main():
                     csv.writer(f).writerow([run, run_args.agent, run_args.patient_id, run_args.seed, episode,
                                             cond, i, sim_seed] + [out[c] for c in RESULT_COLUMNS[8:]])
                 registry.env_specs.pop(worker.env_id, None)
-                if i >= TRACES_KEPT:  # keep disk use small
+                if i >= opt.keep_traces:  # keep disk use small
                     for f in glob.glob(os.path.join(cond_dir, 'testing', 'data', '*_' + str(unique_id) + '.csv')):
                         os.remove(f)
                 del worker

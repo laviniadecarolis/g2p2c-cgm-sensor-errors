@@ -3,7 +3,7 @@
 BIOE70077 Reinforcement Learning for Bioengineers, Imperial College London (2026–27), coursework.
 Author: Lavinia de Carolis. The paper is submitted separately on Canvas and is not in this repository until it has been marked.
 
-> **Version for the paper:** tag `[tag]`, commit `[commit]`.
+> **Version for the paper:** tag `v1.0-submission`.
 
 ## Coursework task
 
@@ -60,7 +60,7 @@ macOS Sonoma 14.3, **CPU only**, Python 3.10.12 (conda).
 ```bash
 git clone https://github.com/laviniadecarolis/g2p2c-cgm-sensor-errors.git
 cd g2p2c-cgm-sensor-errors
-git checkout [tag]
+git checkout v1.0-submission
 conda create -n g2p2c python=3.10.12
 conda activate g2p2c
 pip install -r requirements-mac.txt        # macOS / CPU versions
@@ -171,7 +171,7 @@ Every run that was executed is listed here, including failed and superseded ones
 | `g2p2c_adol7_noplan_s1`–`s3`, first attempt | 9 Dec 2026 | Launched with `--use_planning no`, but `run_RL_agent.py` forces planning on for G2P2C, so these were full G2P2C agents. Stopped early. The option `--ablation_no_planning` was added | Deleted |
 | `g2p2c_adol7_noplan_s1`–`s3`, second attempt | 9 Dec 2026 | Crashed at start (matrix shape error) because the line `args = set_args(args)` was removed by mistake while editing `run_RL_agent.py`. Line restored and runs relaunched (third attempt, used in the paper) | Deleted |
 | `sensor_eval_nomodel_s3`, first attempt | 14 Dec 2026 | The same evaluation was launched by mistake in two terminals at once, so both processes wrote to the same results file and log (400 rows per condition instead of 200). Not used. Evaluation re-run on 16 Dec 2026 | `results/old/sensor_eval_nomodel_s3_duplicated`, `experiments/old/sensor_eval_nomodel_s3_duplicated.log` |
-| `sensor_eval_test`, `test2`, `test3`, `clinical_test` | [dates] | Short checks (2–10 days) that the scripts ran, before the full evaluations | Deleted |
+| `sensor_eval_test`, `test2`, `test3`, `clinical_test` | 29 Nov – 10 Dec 2026 | Short checks (2–10 days) that the scripts ran, before the full evaluations | Deleted |
 | `smoke_ppo`, `smoke_g2p2c` | before 29 Nov 2026 | Very short training runs to check the installation | `results/` |
 ## Expected runtime
 
